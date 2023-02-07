@@ -85,13 +85,13 @@ As operações básicas de uma árvore AVL incluem:
 
 3. Busca: Encontrar um determinado nó na árvore. A busca na árvore AVL também é de O(log n), pois a árvore está balanceada, o que significa que o caminho para o nó desejado é curto.
 
-4. Altura: Calcular a altura da árvore.
+4. Altura: Calcular a altura da árvore. Assim, a sua  altura da árvore AVL é logarítmica em relação ao número de nós. Isto é devido ao fato de que a altura da árvore AVL é proporcional ao logaritmo do número de nós na árvore, resultando em uma complexidade logarítmica para calcular a altura da árvore.
 
-5. Pre-ordem, In-ordem e Pós-ordem: Percorrer a árvore em diferentes ordens para imprimir todos os nós da árvore.
+5. Pre-ordem, In-ordem e Pós-ordem: Percorrer a árvore em diferentes ordens para imprimir todos os nós da árvore. A complexidade dessa operação em uma árvore AVL é O(n), onde n é o número de nós na árvore. Isso se deve ao fato de que cada nó deve ser visitado uma vez durante a percorrência, e a complexidade é proporcional ao número de nós. Em In-ordem, os nós são visitados em ordem crescente (da esquerda para a direita); em Pré-ordem, o nó raiz é visitado antes de seus filhos, enquanto em Pós-ordem, o nó raiz é visitado depois de seus filhos.
 
-6. Rotação: Rotação é uma operação usada para equilibrar a árvore quando um nó é inserido ou removido. Existem duas rotações diferentes: rotação esquerda e rotação direita.
+6. Rotação: Rotação é uma operação usada para equilibrar a árvore quando um nó é inserido ou removido. Existem duas rotações diferentes: rotação esquerda e rotação direita. A sua complexidade é O(1), pois a rotação é uma operação básica e local que consiste apenas em modificar as ligações entre os nós da árvore. Ela é realizada de forma rápida e eficiente, sem necessidade de percorrer toda a árvore ou realizar outras operações de processamento de dados intensivas.
 
-7. Balanço: O balanço é o fator de equilíbrio que indica o grau de desequilíbrio da árvore. O balanço é calculado como a diferença entre as alturas dos filhos esquerdo e direito de um nó. Se o balanço for maior que 1 ou menor que -1, a árvore precisa ser reequilibrada.
+7. Balanço: O balanço é o fator de equilíbrio que indica o grau de desequilíbrio da árvore. O balanço é calculado como a diferença entre as alturas dos filhos esquerdo e direito de um nó. Se o balanço for maior que 1 ou menor que -1, a árvore precisa ser reequilibrada. Dessa forma, esta operação é realizada em tempo constante (O(1)), independentemente do tamanho da árvore.
 
 ## ## ÁRVORE RUBRO-NEGRA ## ##
 
