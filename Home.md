@@ -51,6 +51,29 @@ Estes são alguns dos algoritmos de balanceamento de árvore Binária de Busca m
 
 AVL é um tipo de árvore de busca binária auto-equilibrada, o que significa que ela mantém o seu equilíbrio dinamicamente para garantir que as operações de inserção, remoção e busca sejam executadas em tempo logarítmico.
 
+O equilíbrio é mantido pelo uso da altura balanceada dos nós, onde cada nó tem uma propriedade chamada de fator de balanceamento, que é o resultado da diferença entre a altura de seu filho esquerdo e direito. Se a diferença for maior do que 1, a árvore é considerada desequilibrada e precisa ser reajustada.
+
+A árvore AVL é usada em aplicações que precisam de alta eficiência em busca, inserção e remoção de elementos. Ela é amplamente utilizada em bibliotecas de estrutura de dados, como bibliotecas de índices em banco de dados, sistemas de gerenciamento de arquivos e muito mais.
+
+## ## ÁRVORE AVL ## ## ## VANTAGENS ## ##
+
+As vantagens de uma árvore AVL incluem:
+
+1. Equilíbrio automático: a árvore mantém-se automaticamente equilibrada, o que garante uma alta eficiência na inserção, exclusão e pesquisa de elementos.
+
+2. Tempo de execução O(log n): as operações de inserção, exclusão e pesquisa têm tempo de execução O(log n), o que é uma vantagem significativa em relação a outras estruturas de dados como listas ligadas.
+
+3. Balanceamento de árvore: a altura da árvore é mantida o mais baixa possível, o que garante um desempenho otimizado em relação a outras estruturas de dados.
+
+## ## ÁRVORE AVL ## ## ## DESVANTAGENS ## ##
+
+As desvantagens incluem:
+
+1. Overhead de manutenção: a árvore AVL requer uma manutenção adicional para mantê-la equilibrada, o que pode ser uma desvantagem em algumas situações.
+
+2. Complexidade adicional: a implementação da árvore AVL é mais complexa do que outras estruturas de dados, como árvore binária de pesquisa, devido ao equilíbrio automático.
+
+3. Tempo de implementação mais longo: a implementação da árvore AVL pode ser mais demorada do que outras estruturas de dados, o que pode ser uma desvantagem em situações com prazos apertados.
 
 ## ## ÁRVORE RUBRO-NEGRA ## ##
 
