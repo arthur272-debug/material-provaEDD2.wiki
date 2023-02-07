@@ -5,7 +5,27 @@ A Árvore Binária de Busca (BST, na sigla em inglês) é uma estrutura de dados
 1. Cada nó tem, no máximo, dois filhos, designados como esquerdo e direito.
 2. Para todos os nós, o valor de todos os nós na subárvore à esquerda é menor que o valor do nó atual e o valor de todos os nós na subárvore à direita é maior. 
 
-Isso significa que, em uma BST, a busca por um valor específico pode ser realizada rapidamente. Os processos envolvidos na BST incluem:
+Isso significa que, em uma BST, a busca por um valor específico pode ser realizada rapidamente.
+
+## ## ÁRVORE BINÁRIA DE BUSCA ## ## ## VANTAGENS ## ##
+
+1. Busca eficiente: A busca por valores em uma Árvore Binária de Busca é muito eficiente, com uma complexidade de tempo O(log n), onde n é o número de nós na árvore.
+
+2. Ordenação: A Árvore Binária de Busca mantém a ordenação dos valores dos nós, o que facilita a busca e outras operações.
+
+3. Implementação simples: A Árvore Binária de Busca é fácil de ser implementada e compreendida.
+
+## ## ÁRVORE BINÁRIA DE BUSCA ## ## ## DESVANTAGENS ## ##
+
+1. Desequilíbrio: Sem uma estratégia de balanceamento, a Árvore Binária de Busca pode se tornar desequilibrada, resultando em complexidades de tempo piores, como O(n) em casos extremos.
+
+2. Maior espaço de memória: Uma Árvore Binária de Busca requer mais espaço de memória do que outras estruturas de dados similares, como tabelas de hash, devido às referências para os filhos de cada nó.
+
+3. Operações com complexidade O(n): Algumas operações, como a traversal completa da árvore, têm uma complexidade de tempo O(n), onde n é o número de nós na árvore.
+
+## ## ÁRVORE BINÁRIA DE BUSCA ## ## ## OPERAÇÕES ## ##
+
+Os processos envolvidos na BST incluem:
 
 1. Inserção: Adicionar um novo nó à árvore de acordo com sua propriedade de valor.
 2. Busca: Encontrar o nó que contém o valor desejado.
