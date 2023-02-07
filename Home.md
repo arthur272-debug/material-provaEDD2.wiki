@@ -1,3 +1,20 @@
+## ## ÁRVORE BINÁRIA DE BUSCA ## ##
+
+A Árvore Binária de Busca (BST, na sigla em inglês) é uma estrutura de dados de árvore que cumpre duas propriedades:
+
+1. Cada nó tem, no máximo, dois filhos, designados como esquerdo e direito.
+2. Para todos os nós, o valor de todos os nós na subárvore à esquerda é menor que o valor do nó atual e o valor de todos os nós na subárvore à direita é maior. 
+
+Isso significa que, em uma BST, a busca por um valor específico pode ser realizada rapidamente. Os processos envolvidos na BST incluem:
+
+1. Inserção: Adicionar um novo nó à árvore de acordo com sua propriedade de valor.
+2. Busca: Encontrar o nó que contém o valor desejado.
+3. Remoção: Remover um nó da árvore.
+4. Traversal: Percorrer a árvore em ordem (esquerda-raiz-direita), pré-ordem (raiz-esquerda-direita) ou pós-ordem (esquerda-direita-raiz).
+5. Balanceamento: Mantendo a árvore equilibrada para garantir sua eficiência.
+
+Em geral, a BST é uma estrutura de dados eficiente para armazenar e buscar valores em ordem, especialmente em situações onde as operações de inserção, busca e remoção são frequentes.
+
 ## ## ÁRVORE RUBRO-NEGRA ## ##
 
 Árvore rubro-negra é uma estrutura de dados de árvore binária que mantém a propriedade de balanceamento de árvore. Isso significa que a altura da árvore é mantida o mais curta possível, garantindo assim tempos de acesso rápidos aos dados armazenados na árvore. A cor de cada nó na árvore é marcada como vermelho ou preto, e há regras rigorosas para garantir que a árvore mantenha sua propriedade de balanceamento, mesmo durante inserções e remoções de nós. Estas regras incluem, por exemplo, que um nó vermelho não pode ter filhos vermelhos e que o número de nós pretos em qualquer caminho da raiz até uma folha é sempre o mesmo. A árvore rubro-negra é amplamente utilizada em muitas aplicações, incluindo sistemas de arquivos e bancos de dados, devido a sua eficiência de tempo de acesso e capacidade de manter o balanceamento da árvore.
