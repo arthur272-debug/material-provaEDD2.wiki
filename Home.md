@@ -75,6 +75,24 @@ As desvantagens incluem:
 
 3. Tempo de implementação mais longo: a implementação da árvore AVL pode ser mais demorada do que outras estruturas de dados, o que pode ser uma desvantagem em situações com prazos apertados.
 
+## ## ÁRVORE AVL ## ## ## OPERAÇÕES ## ## ##
+
+As operações básicas de uma árvore AVL incluem:
+
+1. Inserção: Inserir um novo nó na árvore, mantendo o equilíbrio da árvore. O tempo de inserção na árvore AVL é de O(log n), onde n é o número de nós na árvore. Isso ocorre porque, após a inserção, é necessário realizar rotações para manter a propriedade de balanceamento da árvore, o que pode levar a uma sub-árvore mais profunda com o tempo máximo de O(log n).
+
+2. Remoção: Remover um nó da árvore, mantendo o equilíbrio da árvore. A remoção na árvore AVL também é de O(log n), pois é necessário realizar rotações para manter a propriedade de balanceamento da árvore, o que pode levar a uma sub-árvore mais profunda com o tempo máximo de O(log n).
+
+3. Busca: Encontrar um determinado nó na árvore. A busca na árvore AVL também é de O(log n), pois a árvore está balanceada, o que significa que o caminho para o nó desejado é curto.
+
+4. Altura: Calcular a altura da árvore.
+
+5. Pre-ordem, In-ordem e Pós-ordem: Percorrer a árvore em diferentes ordens para imprimir todos os nós da árvore.
+
+6. Rotação: Rotação é uma operação usada para equilibrar a árvore quando um nó é inserido ou removido. Existem duas rotações diferentes: rotação esquerda e rotação direita.
+
+7. Balanço: O balanço é o fator de equilíbrio que indica o grau de desequilíbrio da árvore. O balanço é calculado como a diferença entre as alturas dos filhos esquerdo e direito de um nó. Se o balanço for maior que 1 ou menor que -1, a árvore precisa ser reequilibrada.
+
 ## ## ÁRVORE RUBRO-NEGRA ## ##
 
 Árvore rubro-negra é uma estrutura de dados de árvore binária que mantém a propriedade de balanceamento de árvore. Isso significa que a altura da árvore é mantida o mais curta possível, garantindo assim tempos de acesso rápidos aos dados armazenados na árvore. A cor de cada nó na árvore é marcada como vermelho ou preto, e há regras rigorosas para garantir que a árvore mantenha sua propriedade de balanceamento, mesmo durante inserções e remoções de nós. Estas regras incluem, por exemplo, que um nó vermelho não pode ter filhos vermelhos e que o número de nós pretos em qualquer caminho da raiz até uma folha é sempre o mesmo. A árvore rubro-negra é amplamente utilizada em muitas aplicações, incluindo sistemas de arquivos e bancos de dados, devido a sua eficiência de tempo de acesso e capacidade de manter o balanceamento da árvore.
