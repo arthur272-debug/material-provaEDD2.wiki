@@ -47,6 +47,10 @@ Os processos de balanceamento da Árvore Binária de Busca visam manter a árvor
 
 Estes são alguns dos algoritmos de balanceamento de árvore Binária de Busca mais comuns, mas existem outros também. É importante escolher o algoritmo de balanceamento adequado de acordo com as necessidades do seu projeto.
 
+## ## ÁRVORE AVL ## ##
+
+AVL é um tipo de árvore de busca binária auto-equilibrada, o que significa que ela mantém o seu equilíbrio dinamicamente para garantir que as operações de inserção, remoção e busca sejam executadas em tempo logarítmico.
+
 
 ## ## ÁRVORE RUBRO-NEGRA ## ##
 
