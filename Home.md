@@ -22,7 +22,6 @@ Isso significa que, em uma BST, a busca por um valor específico pode ser realiz
 2. Maior espaço de memória: Uma Árvore Binária de Busca requer mais espaço de memória do que outras estruturas de dados similares, como tabelas de hash, devido às referências para os filhos de cada nó.
 
 3. Operações com complexidade O(n): Algumas operações, como a traversal completa da árvore, têm uma complexidade de tempo O(n), onde n é o número de nós na árvore.
-
 ## ## ÁRVORE BINÁRIA DE BUSCA ## ## ## OPERAÇÕES ## ##
 
 Os processos envolvidos na BST incluem:
@@ -34,6 +33,19 @@ Os processos envolvidos na BST incluem:
 5. Balanceamento: Mantendo a árvore equilibrada para garantir sua eficiência.
 
 Em geral, a BST é uma estrutura de dados eficiente para armazenar e buscar valores em ordem, especialmente em situações onde as operações de inserção, busca e remoção são frequentes.
+
+## ## ÁRVORE BINÁRIA DE BUSCA ## ## ## BALANCEAMENTO ## ##
+
+Os processos de balanceamento da Árvore Binária de Busca visam manter a árvore equilibrada, garantindo que as operações de inserção, remoção e busca tenham tempo de execução O(log n). Alguns dos algoritmos de balanceamento mais comuns são:
+
+1. AVL (Árvore de Balanceamento de Altura): É uma árvore de busca binária balanceada que mantém a diferença de altura entre os filhos esquerdo e direito de cada nó em no máximo 1. Se um nó fica desequilibrado, ele é rotacionado para corrigir o desequilíbrio.
+
+2. Árvore Rubro-Negra: É uma árvore de busca binária que mantém a propriedade de que todas as folhas são pretas. Além disso, todas as rotas de um nó até uma folha devem conter o mesmo número de nós pretos. Se um nó fica desequilibrado, ele é recolorido ou rotacionado para corrigir o desequilíbrio.
+
+3. Árvore Splay: É uma árvore de busca binária dinâmica que ajusta a posição de um nó acessado recentemente para a raiz da árvore. Isso permite que as operações subsequentes sejam mais rápidas, já que a busca se concentra na região da árvore onde os nós mais recentemente acessados estão localizados.
+
+Estes são alguns dos algoritmos de balanceamento de árvore Binária de Busca mais comuns, mas existem outros também. É importante escolher o algoritmo de balanceamento adequado de acordo com as necessidades do seu projeto.
+
 
 ## ## ÁRVORE RUBRO-NEGRA ## ##
 
