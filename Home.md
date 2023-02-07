@@ -22,17 +22,18 @@ Isso significa que, em uma BST, a busca por um valor específico pode ser realiz
 2. Maior espaço de memória: Uma Árvore Binária de Busca requer mais espaço de memória do que outras estruturas de dados similares, como tabelas de hash, devido às referências para os filhos de cada nó.
 
 3. Operações com complexidade O(n): Algumas operações, como a traversal completa da árvore, têm uma complexidade de tempo O(n), onde n é o número de nós na árvore.
+
 ## ## ÁRVORE BINÁRIA DE BUSCA ## ## ## OPERAÇÕES ## ##
 
 Os processos envolvidos na BST incluem:
 
-1. Inserção: Adicionar um novo nó à árvore de acordo com sua propriedade de valor.
-2. Busca: Encontrar o nó que contém o valor desejado.
-3. Remoção: Remover um nó da árvore.
-4. Traversal: Percorrer a árvore em ordem (esquerda-raiz-direita), pré-ordem (raiz-esquerda-direita) ou pós-ordem (esquerda-direita-raiz).
+1. Inserção: Adicionar um novo nó à árvore de acordo com sua propriedade de valor. O tempo de inserção é O(log n), onde n é o número de nós na árvore. Isso é possível porque, a cada passo, a árvore é dividida ao meio, reduzindo o espaço de busca.
+2. Busca: Encontrar o nó que contém o valor desejado. O tempo de remoção é também O(log n), pois é semelhante à busca e o número de nós que precisam ser verificados é reduzido a cada passo.
+3. Remoção: Remover um nó da árvore. O tempo de busca é O(log n), pois é semelhante à inserção e o número de nós que precisam ser verificados é reduzido a cada passo.
+4. Traversal: Percorrer a árvore em ordem (esquerda-raiz-direita), pré-ordem (raiz-esquerda-direita) ou pós-ordem (esquerda-direita-raiz). Assim, o tempo dessas operações são O(n), pois todos os nós da árvore precisam ser visitados.
 5. Balanceamento: Mantendo a árvore equilibrada para garantir sua eficiência.
 
-Em geral, a BST é uma estrutura de dados eficiente para armazenar e buscar valores em ordem, especialmente em situações onde as operações de inserção, busca e remoção são frequentes.
+O motivo para essas complexidades é que a Árvore Binária de Busca mantém uma ordenação dos nós, permitindo que a busca se concentre na metade da árvore relevante a cada passo. Além disso, a manutenção da árvore equilibrada garante que a complexidade não seja piorada para O(n) em casos extremos. Em geral, a BST é uma estrutura de dados eficiente para armazenar e buscar valores em ordem, especialmente em situações onde as operações de inserção, busca e remoção são frequentes.
 
 ## ## ÁRVORE BINÁRIA DE BUSCA ## ## ## BALANCEAMENTO ## ##
 
